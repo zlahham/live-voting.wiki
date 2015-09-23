@@ -19,11 +19,13 @@ https://github.com/tristandunn/pusher-fake-example/blob/master/spec/support/help
 
 The way they determine which environment they are in is a bit strange. This is because it's in the erb of the index.html.erb. They've put code for the test environment in the production code. 
 
-```    <% if defined?(PusherFake) %>
+```   
+ <% if defined?(PusherFake) %>
       Pusher.instance = <%== PusherFake.javascript %>;
     <% else %>
       // Other environments, such as production.
     <% end %>
+
 ```
 
 What I am understanding it does is gets PusherFake to run if in the test environment. Feels a bit dirty as the line above is some javascript to get the window listening. The same thing that $(document).ready does with jquery
