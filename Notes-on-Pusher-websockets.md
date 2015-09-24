@@ -1,6 +1,6 @@
 #Pusher set up in application
 
-In our application we have used pusher to enable live 
+Our application allows users to create events with questions. A link to the event is sent out to audience members and from the Event main page the user can publish the question and it will appear on the audiences event screen. We used pusher to do this.
 
 ##back end rails set up
 
@@ -18,9 +18,7 @@ We gitignored this file for safety. Heroku has really good Pusher integration so
 
 ##How Pusher was used for publishing questions to voters
 
-Our application allows users to create events with questions. A link to the event is sent out to audience members and from the Event main page the user can publish the question and it will appear on the audiences event screen. We used pusher to do this.
-
-The way this works is in the view of of the even page there javascript that connects the client to a websocket hosted by pusher.
+In the view of of the even page there javascript that connects the client to a websocket hosted by pusher.
 
 ``` js 
 pusher = new Pusher('8881c0f8a42807b64625', {
