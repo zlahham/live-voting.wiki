@@ -53,3 +53,6 @@ We could use this same make method to make the multiple choice answers appear.
       list.appendChild(item);
     });
 ```
+
+### New Bamboo Pusher integration blog post
+https://www.new-bamboo.co.uk/blog/2010/05/21/integrating-pusher-into-a-complex-app-in-one-day/
