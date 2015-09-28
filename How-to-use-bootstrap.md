@@ -48,5 +48,7 @@ then:
 
 This is powerful, because it means you can set up 'global' variables to use in several places in your stylesheets that, if you want to change, you only have to change it in one place.
 
-Good resource for starting out with sass:
+Sass has loads of powerful features. I highly recommend checking out Nesting - it becomes your standard after you've used it once! The `&` is also really useful.
+
+Good resource for sass joy:
 http://sass-lang.com/guide
