@@ -45,3 +45,8 @@ then:
   background-color: $my-global-awesome-colour;
 }
 ```
+
+This is powerful, because it means you can set up 'global' variables to use in several places in your stylesheets that, if you want to change, you only have to change it in one place.
+
+Good resource for starting out with sass:
+http://sass-lang.com/guide
