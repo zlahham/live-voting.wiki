@@ -16,4 +16,32 @@ For an example, we'll change the value of the `@font-size-base` variable to `18p
 
 The imports and files have been setup already for this app. All you need to do is change the `@` to a `$` and assign the desired value to it, so:
 
-Simply insert `$body-bg: 18px;` into assets/stylesheets/bootstrap-variables.scss and it's done.
+Simply insert `$body-bg: 18px;` into assets/stylesheets/sass-variables.scss and it's done.
+
+
+### Other awesome features of this approach
+
+There are infinite possibilities with this, but basically you can use the sass variables in your scss files. For example, let's say you have set `$body-bg: #F3E5C2`, you could then do `$text-color: $body-bg`.
+
+You can also use the variables in your custom.scss stylesheet with something like:
+
+```
+.events {
+  color: $body-bg;
+}
+```
+
+Another great thing about sass is that you can make your own sass variables:
+
+/assets/stylesheets/sass-variables.scss
+```
+$my-global-awesome-colour: #F3F3F3;
+```
+
+then:
+/assets/stylesheets/custom.scss
+```
+.events {
+  background-color: $my-global-awesome-colour;
+}
+```
